@@ -16,3 +16,8 @@
 
 ## Maybe later
 - tight integration with game (is this even possible)
+
+
+
+### short url
+- http://goo.gl/pkGAVa
